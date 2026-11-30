@@ -27,6 +27,10 @@ A personal book library and reading tracker built with React. BookShelf allows y
 ### My Library
 ![My Library](<My Library.png>)
 
+## Live Demo
+
+[Open BookShelf](https://bookshelfzd.netlify.app/)
+
 ## Project Structure
 
 ```text
