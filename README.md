@@ -16,6 +16,17 @@ A personal book library and reading tracker built with React. BookShelf allows y
 * **APIs:** Google Books API (Primary), Open Library API (Fallback)
 * **Storage:** Browser LocalStorage
 
+## Screenshots
+
+### Dashboard
+![Dashboard](Dashboard-1.png)
+
+### Discover Books
+![Discover](Discover.png)
+
+### My Library
+![My Library](<My Library.png>)
+
 ## Project Structure
 
 ```text
